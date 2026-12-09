@@ -7,7 +7,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;900&family=Courier+Prime:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./lego-base.css">
     <link rel="stylesheet" href="style.css?v=noc_cyber_2.0">
+    <link rel="stylesheet" href="./lego-suite.css">
 </head>
 <body>
     <!-- 上部ステータスバー（ポップ・カフェ＆通信ラボ風） -->
@@ -17,6 +19,8 @@
             <span class="brand-text">ねこカフェ通信ラボ（第5章：パケット通信＆小規模LAN体験）</span>
         </div>
         <div class="header-controls">
+            <button type="button" id="btn-suite-mock" class="retro-btn btn-small">📋 共通テスト演習</button>
+            <button type="button" id="btn-suite-hub" class="retro-btn btn-small">🔥 特訓＆推し</button>
             <button id="review-open-btn" class="retro-btn btn-small" onclick="openReviewModal()">📖 通信とLANの仕組み図鑑</button>
             <button id="mute-btn" class="retro-btn btn-small" onclick="toggleMute()">🔇 消音中</button>
         </div>
@@ -409,6 +413,10 @@
         <span>BGM: 魔王魂</span>
     </footer>
 
+    <script src="./lego-audio.js"></script>
+    <script src="./lego-ui.js"></script>
     <script src="main.js"></script>
+    <script src="./lego-suite.js"></script>
+    <script src="./suite_exam.js"></script>
 </body>
 </html>
